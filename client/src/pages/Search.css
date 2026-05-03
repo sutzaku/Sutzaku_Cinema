@@ -1,0 +1,120 @@
+.search__header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.search__title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.search__subtitle {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+.search__bar {
+  position: relative;
+  max-width: 640px;
+  margin: 0 auto 48px;
+}
+
+
+.search__input {
+  width: 100%;
+  padding: 18px 50px 18px 54px;
+  background: var(--bg-surface);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-xl);
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  transition: all var(--transition-base);
+}
+
+.search__input:focus {
+  border-color: var(--accent-green);
+  box-shadow: 0 0 0 4px var(--accent-green-glow);
+  outline: none;
+}
+
+.search__input::placeholder {
+  color: var(--text-muted);
+}
+
+.search__clear {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.search__clear:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--text-primary);
+}
+
+.search__count {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+.search__results {
+  margin-bottom: 40px;
+}
+
+.search__load-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.search__empty,
+.search__prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 40vh;
+  gap: 16px;
+  text-align: center;
+}
+
+.search__empty-icon,
+.search__prompt-icon {
+  margin-bottom: 8px;
+}
+
+.search__empty h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.search__empty p,
+.search__prompt p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .search__title {
+    font-size: 2rem;
+  }
+
+  .search__input {
+    padding: 16px 44px 16px 48px;
+    font-size: 1rem;
+  }
+}

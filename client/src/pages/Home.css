@@ -1,0 +1,10 @@
+.home__content {
+  margin-bottom: 20px;
+  margin-top: 20px;
+  position: relative;
+  z-index: 10;
+}
+
+.home__hero-skeleton {
+  border-radius: var(--radius-lg);
+}
